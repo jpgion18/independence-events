@@ -1,38 +1,44 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "factoryworkers.independence-events.com"
-        }
-      ],
-      "destination": "/factoryworkers/index.html"
-    }
-  ],
   "headers": [
     {
       "source": "/photos/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/assets/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "geolocation=(), microphone=(), camera=()" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "geolocation=(), microphone=(), camera=()"
+        }
       ]
     }
   ],
@@ -41,6 +47,38 @@
       "source": "/wedding-survey",
       "destination": "/wedding-survey.html",
       "permanent": false
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "factoryworkers.independence-events.com"
+        }
+      ],
+      "destination": "https://www.independence-events.com/venues/factory-workers",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "fortnightly.independence-events.com"
+        }
+      ],
+      "destination": "https://www.independence-events.com/venues/haddon-fortnightly",
+      "permanent": true
+    },
+    {
+      "source": "/factoryworkers",
+      "destination": "/venues/factory-workers",
+      "permanent": true
+    },
+    {
+      "source": "/haddonfortnightly",
+      "destination": "/venues/haddon-fortnightly",
+      "permanent": true
     }
   ]
 }

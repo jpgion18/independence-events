@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.independence-events.com/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -24,15 +24,21 @@
     </image:image>
   </url>
   <url>
-    <loc>https://factoryworkers.independence-events.com/</loc>
-    <lastmod>2026-09-01</lastmod>
+    <loc>https://www.independence-events.com/venues</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://fortnightly.independence-events.com/</loc>
-    <lastmod>2026-09-01</lastmod>
+    <loc>https://www.independence-events.com/venues/factory-workers</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.independence-events.com/venues/haddon-fortnightly</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
