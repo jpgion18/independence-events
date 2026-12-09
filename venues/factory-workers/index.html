@@ -606,7 +606,6 @@ var CONFIG = {
 };
 document.documentElement.style.setProperty("--accent", CONFIG.ACCENT);
 document.getElementById("signoff").textContent = CONFIG.BUSINESS_NAME;
-document.title = "Check Your Date — " + CONFIG.BUSINESS_NAME;
 (function applyLabels(){
   var L = CONFIG.LABELS;
   ["p1","p2","email","phone","date","venue","source","message"].forEach(function(key){
@@ -651,7 +650,7 @@ function showSuccess(){
   document.getElementById("echoEmail").textContent = val("email");
   form.style.display = "none";
   document.querySelector(".tape").style.display = "none";
-  document.querySelector("h1").style.display = "none";
+  document.querySelector(".form-section h1").style.display = "none";
   document.querySelector(".sub").style.display = "none";
   document.getElementById("successBox").style.display = "block";
 }
